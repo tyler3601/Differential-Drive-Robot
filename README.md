@@ -1,11 +1,4 @@
-__pychache__/
-*.pyc
+# ME450 Embedded Systems Homework 3
+Author: Tyler Moran
 
-.vscode/
-*.swp
-*~
-.#*
-
-build/
-install/
-log/
+This package simulates a differential drive robot that can navigate obstacles in a simulated environment.
