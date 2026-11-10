@@ -4,7 +4,7 @@
 
     <xacro:property name="yaml_file" value="$(find diff_drive)/config/physical.yaml" />
 
-    <xacro:property name="physical" value="${xacro.load_yaml(yaml_file)}" />
+    <xacro:property name="physical" value="${xacro.load_yaml(yaml_file)['diff_drive']['ros__parameters']}" />
 
 
 
