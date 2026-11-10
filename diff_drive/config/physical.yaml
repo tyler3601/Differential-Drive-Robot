@@ -1,0 +1,16 @@
+diff_drive:
+  ros__parameters:
+    body:
+      length: 0.40
+      width: 0.25
+      height: 0.12
+      mass: 2.0
+
+    wheel:
+      radius: 0.08
+      width: 0.04
+      mass: 0.25
+
+    caster:
+      radius: 0.035
+      mass: 0.10

@@ -1,0 +1,14 @@
+
+Source: Google Gemini
+Date: November 10, 2026
+Topic: Moment of inertia tensor for a rectangular prism
+
+Purpose:
+Used to verify the principal moments of inertia for a uniform
+rectangular box about its centroidal principal axes.
+
+Reference equations:
+
+Ixx = (1/12) * m * (h^2 + d^2)
+Iyy = (1/12) * m * (w^2 + d^2)
+Izz = (1/12) * m * (w^2 + h^2)

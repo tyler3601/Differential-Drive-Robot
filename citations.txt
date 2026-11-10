@@ -1,0 +1,7 @@
+
+[1] Google Gemini, version not specified. Google. Used On: 11/10/2026.
+    Used to reference and verify the mass moment of inertia tensor
+    for a uniform solid rectangular prism in ddrive.urdf.xacro.
+    AI reference material: ai_citations/gemini_inertia.txt
+
+
