@@ -1,0 +1,6 @@
+Source: OpenAI ChatGPT (GPT-6)  
+Date: November 10, 2026
+
+ChatGPT was used to help write the Xacro code for the top and bottom caster joints,
+ including their fixed joint connections to `base_link` and their positions based on
+  the robot's wheel and caster dimensions.

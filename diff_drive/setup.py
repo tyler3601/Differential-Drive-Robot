@@ -1,4 +1,16 @@
 from setuptools import find_packages, setup
+from pathlib import Path
+
+def recursive_files(prefix, path):
+    """
+    Recurse over path returning a list of tuples suitable for use with setuptools data_files.
+    :param prefix: prefix path to prepend to the path
+    :param path: Path to directory to recurse. Path should not have a trailing '/'
+    :return: List of tuples. First element of each tuple is destination path, second element is a list of files to copy to that path
+    """
+    return [(str(Path(prefix)/subdir),
+             [str(file) for file in subdir.glob('*') if not file.is_dir()] ) for subdir in Path(path).glob('**') if subdir.is_dir()]
+
 
 package_name = 'diff_drive'
 
@@ -10,7 +22,7 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
-
+        ('share/' + package_name + '/hook', ['env-hooks/ddrive.dsv']),
         ('share/' + package_name + '/config', [
             'config/physical.yaml',
             'config/ddrive_rviz.rviz',
@@ -23,6 +35,9 @@ setup(
             'launch/ddrive.launch.xml',
             'launch/ddrive_rviz.launch.xml',
         ]),
+        *recursive_files('share/' + package_name, "models"),
+        *recursive_files('share/' + package_name, "worlds"),
+        *recursive_files('share/' + package_name, "launch")
 
     ],
     package_data={'': ['py.typed']},
