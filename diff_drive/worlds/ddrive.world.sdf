@@ -49,14 +49,14 @@
     <include>
         <uri>model://cardboard_box</uri>
         <name>cardboard_box_1</name>
-        <pose>3 1 0.15 0 0 0</pose>
+        <pose>2 -2 0.15 0 0 0</pose>
     </include>
 
     <!-- Cardboard box 2 -->
     <include>
         <uri>model://cardboard_box</uri>
         <name>cardboard_box_2</name>
-        <pose>3 -1 0.15 0 0 0</pose>
+        <pose>-2 -2 0.15 0 0 0</pose>
     </include>
 
     <!-- END_CITATION -->
@@ -64,12 +64,22 @@
     <include>
         <uri>model://jersey_barrier</uri>
         <name>jersey_barrier_1</name>
-        <pose>2 1 0 0 0 0</pose>
+        <pose>3 4 0 0 0 0</pose>
     </include>
     <include>
         <uri>model://jersey_barrier</uri>
         <name>jersey_barrier_2</name>
-        <pose>2 -1 0 0 0 0</pose>
+        <pose>3 -4 0 0 0 0</pose>
+    </include>
+    <include>
+        <uri>https://fuel.gazebosim.org/1.0/antony/models/Static_Car</uri>
+        <name>static_car</name>
+        <pose>5 -5 0 0 0 0</pose>
+    </include>
+    <include>
+        <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Construction%20Cone</uri>
+        <name>construction_cone</name>
+        <pose>-5 -3 0 0 0 0</pose>
     </include>
 
   </world>
