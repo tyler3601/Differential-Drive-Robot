@@ -19,5 +19,11 @@
 
     AI reference: ai_citations/chatgpt_joint_state_plugin.txt
 
+[5] OpenAI ChatGPT (GPT-6). OpenAI. Used On: 11/10/2026.
+    Used to configure the Asphalt Plane and Cardboard Box models
+    in ddrive.world.sdf, including model placement and positioning.
+
+    AI reference: ai_citations/chatgpt_world_models.txt
+
 
 

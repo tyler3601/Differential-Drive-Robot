@@ -1,0 +1,7 @@
+Source: OpenAI ChatGPT (GPT-6)  
+Date: November 10, 2026
+
+ChatGPT helped configure the Asphalt Plane and Cardboard Box models
+in `ddrive.world.sdf`, including their model URIs, names,
+and positions. It also helped determine the appropriate
+Z-coordinates based on the models' geometry and dimensions.
