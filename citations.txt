@@ -9,6 +9,9 @@
     and bottom caster links in ddrive.urdf.xacro, including
     their positions relative to base_link.
 
-    xt
+[3] OpenAI ChatGPT (GPT-6). OpenAI. Used On: 11/10/2026.
+    Used to implement the conditional Gazebo Xacro include
+    in ddrive.urdf.xacro.
+
 
 

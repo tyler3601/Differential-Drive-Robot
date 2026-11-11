@@ -14,6 +14,20 @@
 <xacro:property name="height" value="${physical['body']['height']}"/>
 
 
+<!-- BEGIN_CITATION [3] -->
+
+<xacro:arg name="gazebo" default="false"/>
+
+<xacro:if value="$(arg gazebo)">
+    <xacro:include filename="$(find diff_drive)/urdf/ddrive.gazebo.xacro"/>
+</xacro:if>
+
+<!-- END_CITATION -->
+
+
+
+
+
 <xacro:macro name="wheel_link" params="name radius width mass">
     <link name="${name}">
         <visual>

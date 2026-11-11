@@ -1,0 +1,8 @@
+Source: OpenAI ChatGPT (GPT-6)  
+Date: November 10, 2026
+
+ChatGPT helped write and explain the Xacro argument
+and conditional include statements in `ddrive.urdf.xacro`.
+These statements allow Gazebo-specific configurations 
+from `ddrive.gazebo.xacro` to be included only when the
+`gazebo` argument is true.
