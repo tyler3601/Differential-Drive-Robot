@@ -1,5 +1,36 @@
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 <gazebo>
+    <plugin
+    name="gz::sim::systems::DiffDrive"
+    filename="gz-sim-diff-drive-system">
+
+    <left_joint>left_wheel_joint</left_joint>
+    <right_joint>right_wheel_joint</right_joint>
+
+    <wheel_separation>${physical['body']['width'] + physical['wheel']['width']}</wheel_separation>
+    <wheel_radius>${physical['wheel']['radius']}</wheel_radius>
+    <!-- Listen for Velcity Commands in gazebo -->
+    <topic>cmd_vel</topic>
+    <!-- Publish Odometry -->
+    <odom_topic>odom</odom_topic>
+    </plugin>
+
+
+    <!-- BEGIN_CITATION [4] -->
+
+    <plugin
+        filename="gz-sim-joint-state-publisher-system"
+        name="gz::sim::systems::JointStatePublisher">
+
+        <joint_name>left_wheel_joint</joint_name>
+        <joint_name>right_wheel_joint</joint_name>
+
+    </plugin>
+
+    <!-- END_CITATION -->
+
+
+
 
 </gazebo>
 <gazebo reference="bottom_caster_link">

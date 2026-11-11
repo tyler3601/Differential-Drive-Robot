@@ -1,0 +1,6 @@
+Source: OpenAI ChatGPT (GPT-6)  
+Date: November 10, 2026
+
+ChatGPT suggested using Gazebo's JointStatePublisher plugin to publish simulated wheel joint states. 
+It helped generate and explain the plugin configuration in `ddrive.gazebo.xacro`, including 
+the two wheel joint names.

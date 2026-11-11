@@ -13,5 +13,11 @@
     Used to implement the conditional Gazebo Xacro include
     in ddrive.urdf.xacro.
 
+[4] OpenAI ChatGPT (GPT-6). OpenAI. Used On: 11/10/2026.
+    Used to identify and configure Gazebo's JointStatePublisher
+    plugin for publishing simulated wheel joint states.
+
+    AI reference: ai_citations/chatgpt_joint_state_plugin.txt
+
 
 

@@ -14,7 +14,7 @@
 <xacro:property name="height" value="${physical['body']['height']}"/>
 
 
-<!-- BEGIN_CITATION [3] -->
+<!-- BEGIN_CITATION [] -->
 
 <xacro:arg name="gazebo" default="false"/>
 
