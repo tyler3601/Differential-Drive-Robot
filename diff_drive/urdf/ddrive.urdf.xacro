@@ -41,6 +41,32 @@
     </link>
 </xacro:macro>
 
+<xacro:macro name="caster_link" params="name radius mass">
+    <link name="${name}">
+        <visual>
+            <geometry>
+                <sphere radius="${radius}"/>
+            </geometry>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="${radius}"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="${mass}"/>
+            <inertia
+                ixx="${(2.0/5.0)*mass*radius**2}"
+                ixy="0"
+                ixz="0"
+                iyy="${(2.0/5.0)*mass*radius**2}"
+                iyz="0"
+                izz="${(2.0/5.0)*mass*radius**2}"/>
+        </inertial>
+    </link>
+
+</xacro:macro>
+
 
     <link name="base_link">
         <visual>
@@ -94,5 +120,36 @@
         <child link="right_wheel_link" />
         <axis xyz="0 1 0"/>
     </joint>
+
+    
+    <!-- BEGIN_CITATION [2] -->
+
+    <joint name="top_caster_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="top_caster_link"/>
+        <origin xyz="${physical['caster']['x_offset']} 0 ${physical['wheel']['radius'] - physical['caster']['radius']}"
+                rpy="0 0 0"/>
+    </joint>
+
+    <joint name="bottom_caster_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="bottom_caster_link"/>
+        <origin xyz="${physical['caster']['x_offset']} 0 ${-physical['wheel']['radius'] + physical['caster']['radius']}"
+                rpy="0 0 0"/>
+    </joint>
+
+    <!-- END_CITATION -->
+
+    <xacro:caster_link
+    name="top_caster_link"
+    radius="${physical['caster']['radius']}"
+    mass="${physical['caster']['mass']}"/>
+
+    <xacro:caster_link
+    name="bottom_caster_link"
+    radius="${physical['caster']['radius']}"
+    mass="${physical['caster']['mass']}"/>
+
+
 
 </robot>

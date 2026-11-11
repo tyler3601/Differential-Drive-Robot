@@ -15,3 +15,4 @@ diff_drive:
     caster:
       radius: 0.035
       mass: 0.10
+      x_offset: -0.15

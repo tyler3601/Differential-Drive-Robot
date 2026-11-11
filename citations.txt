@@ -4,4 +4,11 @@
     for a uniform solid rectangular prism in ddrive.urdf.xacro.
     AI reference material: ai_citations/gemini_inertia.txt
 
+[2] OpenAI ChatGPT (GPT-6). OpenAI. Used On: 11/10/2026.
+    Used to generate and explain the fixed joints for the top
+    and bottom caster links in ddrive.urdf.xacro, including
+    their positions relative to base_link.
+
+    xt
+
 
