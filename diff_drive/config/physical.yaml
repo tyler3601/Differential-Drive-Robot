@@ -10,6 +10,7 @@ diff_drive:
       radius: 0.08
       width: 0.04
       mass: 0.25
+      x_offset: 0.12
 
     caster:
       radius: 0.035
