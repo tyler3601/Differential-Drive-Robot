@@ -34,6 +34,7 @@ setup(
         ('share/' + package_name + '/launch', [
             'launch/ddrive.launch.xml',
             'launch/ddrive_rviz.launch.xml',
+            'launch/bridge.yaml',
         ]),
         *recursive_files('share/' + package_name, "models"),
         *recursive_files('share/' + package_name, "worlds"),
