@@ -17,13 +17,14 @@
     Used to identify and configure Gazebo's JointStatePublisher
     plugin for publishing simulated wheel joint states.
 
-    AI reference: ai_citations/chatgpt_joint_state_plugin.txt
-
 [5] OpenAI ChatGPT (GPT-6). OpenAI. Used On: 11/10/2026.
     Used to configure the Asphalt Plane and Cardboard Box models
     in ddrive.world.sdf, including model placement and positioning.
 
-    AI reference: ai_citations/chatgpt_world_models.txt
+[6] ChatGPT (OpenAI), November 12, 2026.
+Assistance with figuring out good way to go back and forth between
+forward and backward motion
 
-
-
+[7] ChatGPT (OpenAI), November 12, 2026.
+Assistance with adding a bright orange material to the base_link
+of the differential-drive robot in ddrive.gazebo.xacro.

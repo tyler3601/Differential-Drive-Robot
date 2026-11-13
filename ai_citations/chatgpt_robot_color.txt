@@ -1,0 +1,2 @@
+ChatGPT assisted with adding Gazebo visual to make 
+chassis orange color

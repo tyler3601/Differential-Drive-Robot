@@ -44,4 +44,15 @@
     <mu1>0.0</mu1>
     <mu2>0.0</mu2>
 </gazebo>
+
+<!-- BEGIN_CITATION [7] -->
+<gazebo reference="base_link">
+    <visual>
+        <material>
+            <ambient>1.0 0.3 0.0 1.0</ambient>
+            <diffuse>1.0 0.3 0.0 1.0</diffuse>
+        </material>
+    </visual>
+</gazebo>
+<!-- END_CITATION -->
 </robot>

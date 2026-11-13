@@ -2,11 +2,13 @@
 Author: Tyler Moran
 
 ## Overview
-This package simulates a differential drive robot that can navigate obstacles in a simulated environment.
+This package simulates a differential drive robot that flips over itself.
 
 ## Instructions
-1. Use `ros2 launch diff_drive ddrive_rviz.launch.xml` to visualize the robot in RViz.
-2. Use `gz sim diff_drive/worlds/ddrive.world.sdf` to launch the Gazebo world.
+1. Use `ros2 launch diff_drive ddrive.launch.xml` to launch Gazebo and Rviz
+2. Use `ros2 run diff_drive flip` to run the flip controller 
 
-## Progress
-1. Still need to complete the launch file, ROS-Gazebo bridge, and flip controller.
+## Flip Demonstration
+The robot moves forward and backward by flipping over its Y-axis.It defintely does not work perfectly and could use quite a bit of tuning
+
+## Video

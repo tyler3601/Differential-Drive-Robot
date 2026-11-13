@@ -1,0 +1,3 @@
+ChatGPT helped develop and explain the expression
+(self._count // 6) % 2 == 0, which alternates between
+forward and backward commands every six timer callbacks.
