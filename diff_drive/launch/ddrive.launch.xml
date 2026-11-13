@@ -27,4 +27,8 @@
       config_file="$(find-pkg-share diff_drive)/launch/bridge.yaml"/>
 
   <executable cmd="gz sim -g" if="$(var use_gui)" on_exit="shutdown" />
+  
+  <include file="$(find-pkg-share diff_drive)/launch/ddrive_rviz.launch.xml">
+    <arg name="view_only" value="false"/>
+  </include>
 </launch>
