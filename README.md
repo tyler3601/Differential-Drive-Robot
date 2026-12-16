@@ -13,4 +13,4 @@ This package simulates a differential drive robot that flips over itself.
 The robot moves forward and backward by flipping over its Y-axis. The flip controller still needs tuning.
 
 ## Video
-https://github.com/user-attachments/assets/7e7edd72-0903-49ca-aeec-6a92e61f3839
+https://github.com/user-attachments/assets/597a90d3-ea16-44fc-b95b-8d1571b50714
